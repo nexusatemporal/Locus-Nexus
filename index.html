@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LOCUS | Sistema de Gestão</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --primary: #FF7300;
+        --primary-hover: #E56700;
+        --primary-light: #FFF4EB;
+        --gray-dark: #4B4B4D;
+        --gray-medium: #6B6B6D;
+        --gray-light: #9CA3AF;
+        --bg-dark: #0F0F0F;
+        --bg-card-dark: #1A1A1A;
+        --bg-light: #FFFFFF;
+        --bg-card-light: #F9FAFB;
+        --success: #10B981;
+        --warning: #F59E0B;
+        --error: #EF4444;
+      }
+      body {
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      }
+      .transition-theme {
+        transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      }
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              nexus: {
+                DEFAULT: '#FF7300',
+                hover: '#E56700',
+                light: '#FFF4EB',
+              },
+              gray: {
+                dark: '#4B4B4D',
+                medium: '#6B6B6D',
+                light: '#9CA3AF',
+              },
+              background: {
+                dark: '#0F0F0F',
+                cardDark: '#1A1A1A',
+                light: '#FFFFFF',
+                cardLight: '#F9FAFB',
+              }
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
